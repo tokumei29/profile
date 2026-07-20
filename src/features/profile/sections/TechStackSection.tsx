@@ -17,11 +17,11 @@ export function TechStackSection() {
           <dl className={styles.techStackDl}>
             <div className={styles.techStackItem}>
               <dt>Next.js / React</dt>
-              <dd>約 4 年</dd>
+              <dd>約 4.5 年</dd>
             </div>
             <div className={styles.techStackItem}>
               <dt>TypeScript</dt>
-              <dd>約 4 年</dd>
+              <dd>約 4.5 年</dd>
             </div>
             <div className={styles.techStackItem}>
               <dt>Ruby on Rails</dt>
