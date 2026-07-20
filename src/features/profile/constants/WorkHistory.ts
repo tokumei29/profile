@@ -28,10 +28,7 @@ Redmine
 【言語等】
 React.js
 TypeScript
-Vitest
-
-【役割】
-メンバー（チーム内 6 人、プロジェクト 200 名程度）`,
+Vitest`,
   },
   {
     period: '2025年5月〜2026年2月',
