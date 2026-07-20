@@ -9,6 +9,31 @@ export type WorkHistoryRow = {
 
 export const WORK_HISTORY: WorkHistoryRow[] = [
   {
+    period: '2026年5月〜2026年8月',
+    duration: '4ヶ月',
+    summary: `【案件名】
+自治体教育委員会、学校向け校務に関する管理システム
+
+【案件内容】
+・自治体教育委員会、学校向け校務に関する管理システム改修を担当。
+・ウォーターフォール開発でチームと連携しながら、新機能追加や既存機能の改善を実施。
+
+【実施作業】
+・React.js、TypeScript を用いたフロントエンド開発・改修
+・各関係部署、チームとの折衝`,
+    tech: `【開発環境】
+GitHub
+Redmine
+
+【言語等】
+React.js
+TypeScript
+Vitest
+
+【役割】
+メンバー（チーム内 6 人、プロジェクト 200 名程度）`,
+  },
+  {
     period: '2025年5月〜2026年2月',
     duration: '10ヶ月',
     summary: `【案件名】
