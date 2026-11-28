@@ -9,6 +9,29 @@ export type WorkHistoryRow = {
 
 export const WORK_HISTORY: WorkHistoryRow[] = [
   {
+    period: '2026年9月〜現在',
+    duration: '（継続中）',
+    summary: `【案件名】
+通信事業者サービス販売、管理システム 新規開発
+
+【案件内容】
+・大手通信事業者のサービス販売、各種管理システム新規開発にて要件定義から設計、開発まで担当。
+・SE ポジションで各種部署と折衝を行い、上流工程から新機能開発を実施、プログラマーとして実装も担当。
+
+【実施作業】
+・新規機能について開発スケジュール策定や要件定義から実装まで実施
+・Next.js、TypeScript を用いたフロントエンド開発・改修
+・AI を活用した、プロジェクト仕様に基づくコード生成の自動化（GitHub Copilot、Claude Code によるサブエージェント、Skills を用いた AI 駆動開発）`,
+    tech: `【開発環境】
+GitHub
+
+【言語等】
+Next.js
+TypeScript
+Vitest
+Playwright`,
+  },
+  {
     period: '2026年5月〜2026年8月',
     duration: '4ヶ月',
     summary: `【案件名】
